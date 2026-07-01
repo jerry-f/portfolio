@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人作品集 - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="noise-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge" data-animate>可雇佣</div>
+                <h1 class="hero-title" data-animate>
+                    <span class="line">你好，我是</span>
+                    <span class="line highlight">创意开发者</span>
+                </h1>
+                <p class="hero-subtitle" data-animate>将设计愿景转化为数字体验</p>
+                <div class="hero-buttons" data-animate>
+                    <a href="#projects" class="btn btn-primary">查看作品</a>
+                    <a href="#contact" class="btn btn-secondary">联系我</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1" data-animate></div>
+                <div class="floating-card card-2" data-animate></div>
+                <div class="floating-card card-3" data-animate></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>向下滚动</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">关于我</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="large-text">我专注于创建引人注目的数字体验，结合精美的设计与强大的技术。</p>
+                    <p>拥有5年以上的前端开发经验，我帮助品牌和创业公司打造令人难忘的在线形象。从概念到执行，我确保每个细节都完美无瑕。</p>
+                    <div class="skills-tags">
+                        <span class="tag">前端开发</span>
+                        <span class="tag">UI/UX 设计</span>
+                        <span class="tag">创意编程</span>
+                        <span class="tag">品牌设计</span>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">完成项目</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">工作年限</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">30+</div>
+                        <div class="stat-label">满意客户</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">精选作品</h2>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card" data-project>
+                    <div class="project-image">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">查看项目 →</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag-small">网页设计</span>
+                            <span class="tag-small">React</span>
+                        </div>
+                        <h3 class="project-title">电商平台重设计</h3>
+                        <p class="project-description">为新兴电商品牌打造的现代化购物体验，提升转化率45%</p>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card" data-project>
+                    <div class="project-image">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">查看项目 →</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag-small">品牌</span>
+                            <span class="tag-small">动画</span>
+                        </div>
+                        <h3 class="project-title">创意工作室网站</h3>
+                        <p class="project-description">充满活力的动画网站，展示设计工作室的创意能力</p>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card" data-project>
+                    <div class="project-image">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">查看项目 →</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag-small">SaaS</span>
+                            <span class="tag-small">仪表板</span>
+                        </div>
+                        <h3 class="project-title">分析仪表板</h3>
+                        <p class="project-description">直观的数据可视化平台，帮助团队做出更好的决策</p>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card" data-project>
+                    <div class="project-image">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">查看项目 →</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag-small">移动端</span>
+                            <span class="tag-small">UI/UX</span>
+                        </div>
+                        <h3 class="project-title">健康追踪应用</h3>
+                        <p class="project-description">优雅的移动应用设计，让健康管理变得简单有趣</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">工作经历</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-timeline>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-period">2021 - 至今</div>
+                        <h3 class="timeline-title">高级前端开发</h3>
+                        <div class="timeline-company">创新科技公司</div>
+                        <p class="timeline-description">领导前端团队开发企业级应用，实施最佳实践和现代开发流程</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-timeline>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-period">2019 - 2021</div>
+                        <h3 class="timeline-title">UI/UX 设计师</h3>
+                        <div class="timeline-company">数字设计工作室</div>
+                        <p class="timeline-description">为各类客户设计并交付用户界面，专注于可用性和美学</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-timeline>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-period">2018 - 2019</div>
+                        <h3 class="timeline-title">初级开发者</h3>
+                        <div class="timeline-company">创业公司</div>
+                        <p class="timeline-description">参与多个产品的开发，学习敏捷开发和团队协作</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">联系我</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="contact-heading">让我们一起创造些什么</h3>
+                    <p class="contact-text">无论是新项目、合作机会，还是只是打个招呼，我都很乐意听到你的声音。</p>
+                    <div class="contact-methods">
+                        <a href="mailto:hello@example.com" class="contact-method">
+                            <span class="method-icon">✉️</span>
+                            <span class="method-text">hello@example.com</span>
+                        </a>
+                        <a href="tel:+86123456789" class="contact-method">
+                            <span class="method-icon">📱</span>
+                            <span class="method-text">+86 123 4567 8900</span>
+                        </a>
+                        <a href="#" class="contact-method">
+                            <span class="method-icon">📍</span>
+                            <span class="method-text">中国，上海</span>
+                        </a>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">GitHub</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Dribbble</a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">姓名</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">邮箱</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">消息</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">发送消息</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">© 2024 个人作品集. 用心设计与开发.</div>
+                <div class="footer-links">
+                    <a href="#about">关于</a>
+                    <a href="#projects">作品</a>
+                    <a href="#experience">经历</a>
+                    <a href="#contact">联系</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
